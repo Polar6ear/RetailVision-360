@@ -1,0 +1,215 @@
+[0m21:05:00.734958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10650bee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107395420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107395ae0>]}
+
+
+============================== 21:05:00.759796 | 25e85bbf-c105-4306-b7ad-d6a545193634 ==============================
+[0m21:05:00.759796 [info ] [MainThread]: Running with dbt=1.10.4
+[0m21:05:00.761859 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/Users/norman/.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt init dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m21:05:00.849505 [info ] [MainThread]: Creating dbt configuration folder at /Users/norman/.dbt
+[0m21:05:14.540754 [debug] [MainThread]: Starter project path: /Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/include/starter_project
+[0m21:05:14.567048 [info ] [MainThread]: 
+Your new dbt project "retailvision360" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:05:14.568013 [info ] [MainThread]: Setting up your profile.
+[0m21:05:59.191690 [error] [MainThread]: Encountered an error:
+
+[0m21:05:59.210171 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 161, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 111, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 168, in prompt
+    value = prompt_func(prompt)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 151, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m21:05:59.216066 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 58.77859, "process_in_blocks": "0", "process_kernel_time": 0.693403, "process_mem_max_rss": "93634560", "process_out_blocks": "0", "process_user_time": 3.655888}
+[0m21:05:59.217227 [debug] [MainThread]: Command `dbt init` failed at 21:05:59.216993 after 58.78 seconds
+[0m21:05:59.218079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10650bee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107756320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107757760>]}
+[0m21:05:59.218890 [debug] [MainThread]: Flushing usage events
+[0m21:06:25.295428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11079beb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111661420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111661ae0>]}
+
+
+============================== 21:06:25.343105 | eb490dab-0b0a-4a48-902c-080c2d281f1c ==============================
+[0m21:06:25.343105 [info ] [MainThread]: Running with dbt=1.10.4
+[0m21:06:25.352214 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/Users/norman/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt init retailvision360_dbt', 'send_anonymous_usage_stats': 'True'}
+[0m21:06:25.471081 [debug] [MainThread]: Starter project path: /Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/include/starter_project
+[0m21:06:25.504220 [info ] [MainThread]: 
+Your new dbt project "retailvision360_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:06:25.505894 [info ] [MainThread]: Setting up your profile.
+[0m21:06:48.582925 [error] [MainThread]: Encountered an error:
+
+[0m21:06:48.642297 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 161, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 111, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 261, in setup_profile
+    adapter = self.ask_for_adapter_choice()
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 242, in ask_for_adapter_choice
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 168, in prompt
+    value = prompt_func(prompt)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 151, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m21:06:48.661738 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 24.121256, "process_in_blocks": "0", "process_kernel_time": 0.756326, "process_mem_max_rss": "92246016", "process_out_blocks": "0", "process_user_time": 4.201925}
+[0m21:06:48.663164 [debug] [MainThread]: Command `dbt init` failed at 21:06:48.662865 after 24.12 seconds
+[0m21:06:48.664342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11079beb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111661420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11165b970>]}
+[0m21:06:48.665339 [debug] [MainThread]: Flushing usage events
+[0m21:06:50.043901 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:07:04.643119 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f873f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11073d510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11073dbd0>]}
+
+
+============================== 21:07:04.655326 | e3d231fc-6682-47ed-8c0a-352b1bd69d73 ==============================
+[0m21:07:04.655326 [info ] [MainThread]: Running with dbt=1.10.4
+[0m21:07:04.656684 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/norman/.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt init retailvision360', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m21:07:04.717175 [info ] [MainThread]: A project called retailvision360 already exists here.
+[0m21:07:04.721559 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.26432413, "process_in_blocks": "0", "process_kernel_time": 0.674472, "process_mem_max_rss": "95838208", "process_out_blocks": "0", "process_user_time": 3.53221}
+[0m21:07:04.723000 [debug] [MainThread]: Command `dbt init` succeeded at 21:07:04.722698 after 0.27 seconds
+[0m21:07:04.723735 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f873f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11073dd80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11073ff10>]}
+[0m21:07:04.724423 [debug] [MainThread]: Flushing usage events
+[0m21:07:06.313338 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:07:42.106852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd23e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ebe53c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ebe5a80>]}
+
+
+============================== 21:07:42.121083 | 173ec5e3-1cf3-4283-bea4-255253ece7c8 ==============================
+[0m21:07:42.121083 [info ] [MainThread]: Running with dbt=1.10.4
+[0m21:07:42.122340 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'profiles_dir': '/Users/norman/.dbt', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt init dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m21:07:54.492443 [debug] [MainThread]: Starter project path: /Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/include/starter_project
+[0m21:07:54.517641 [info ] [MainThread]: 
+Your new dbt project "DBT" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:07:54.519463 [info ] [MainThread]: Setting up your profile.
+[0m21:08:20.121216 [error] [MainThread]: Encountered an error:
+
+[0m21:08:20.128614 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 161, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 111, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 168, in prompt
+    value = prompt_func(prompt)
+  File "/Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/click/termui.py", line 151, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m21:08:20.137698 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 38.28519, "process_in_blocks": "0", "process_kernel_time": 0.65863, "process_mem_max_rss": "96165888", "process_out_blocks": "0", "process_user_time": 3.702656}
+[0m21:08:20.139841 [debug] [MainThread]: Command `dbt init` failed at 21:08:20.139349 after 38.29 seconds
+[0m21:08:20.141449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd23e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10efa22c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10efa3760>]}
+[0m21:08:20.142467 [debug] [MainThread]: Flushing usage events
+[0m21:09:16.479903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eadfe20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9a1450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9a1b10>]}
+
+
+============================== 21:09:16.496804 | 1a05f252-19ad-44db-ba7f-82c8a9948f29 ==============================
+[0m21:09:16.496804 [info ] [MainThread]: Running with dbt=1.10.4
+[0m21:09:16.498829 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/Users/norman/.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt init retailvision-360_dbt', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m21:09:48.720406 [debug] [MainThread]: Starter project path: /Users/norman/Desktop/retailvision-360/.venv/lib/python3.10/site-packages/dbt/include/starter_project
+[0m21:09:48.748781 [info ] [MainThread]: 
+Your new dbt project "retailvision360_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:09:48.750260 [info ] [MainThread]: Setting up your profile.
+[0m21:12:05.611890 [info ] [MainThread]: Profile retailvision360_dbt written to /Users/norman/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m21:12:05.676052 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 169.36098, "process_in_blocks": "0", "process_kernel_time": 0.718892, "process_mem_max_rss": "95870976", "process_out_blocks": "0", "process_user_time": 3.439028}
+[0m21:12:05.758611 [debug] [MainThread]: Command `dbt init` succeeded at 21:12:05.757484 after 169.45 seconds
+[0m21:12:05.762856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eadfe20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10faae8f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9a3f40>]}
+[0m21:12:05.765333 [debug] [MainThread]: Flushing usage events
+[0m21:12:07.574596 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:00:03.951035 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104397e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1052614b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105261b70>]}
+
+
+============================== 22:00:03.980738 | 03618116-580f-4af9-a995-423f950e2bf0 ==============================
+[0m22:00:03.980738 [info ] [MainThread]: Running with dbt=1.10.4
+[0m22:00:03.982970 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/norman/.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt run', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m22:00:03.985345 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/norman/Desktop/retailvision-360/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:00:04.003255 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.6922541, "process_in_blocks": "0", "process_kernel_time": 0.749309, "process_mem_max_rss": "95518720", "process_out_blocks": "0", "process_user_time": 3.4945}
+[0m22:00:04.005426 [debug] [MainThread]: Command `dbt run` failed at 22:00:04.004940 after 0.69 seconds
+[0m22:00:04.007179 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104397e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105260a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105261780>]}
+[0m22:00:04.010677 [debug] [MainThread]: Flushing usage events
+[0m22:00:05.722651 [debug] [MainThread]: An error was encountered while trying to flush usage events
